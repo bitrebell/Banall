@@ -3,9 +3,9 @@ asyncio
 python-dotenv
 python-telegram-bot==22.5
 telegram
-certifi==2025.11.12
+certifi==2026.5.20
 chardet==5.2.0
-idna==3.11
-pyTelegramBotAPI==4.31.0
+idna==3.18
+pyTelegramBotAPI==4.34.0
 requests==2.34.2
-urllib3==2.5.0
+urllib3==2.7.0
