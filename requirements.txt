@@ -1,7 +1,7 @@
 telethon
 asyncio
 python-dotenv
-python-telegram-bot==22.7
+python-telegram-bot==22.8
 telegram
 certifi==2026.5.20
 chardet==5.2.0
