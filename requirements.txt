@@ -4,7 +4,7 @@ python-dotenv
 python-telegram-bot==22.7
 telegram
 certifi==2026.5.20
-chardet==5.2.0
+chardet==7.7.0
 idna==3.18
 pyTelegramBotAPI==4.34.0
 requests==2.32.5
